@@ -1,16 +1,29 @@
-# news_app12
+News App 📰
 
-A new Flutter project.
+A Flutter news application that displays the latest headlines across multiple categories using a news API.
 
-## Getting Started
+Features
+Browse news by category
+Categories include:
+General
+Science
+Technology
+Health
+Sports
+Business
+Entertainment
+Real-time news fetching from API
+Clean and responsive UI
+Open full articles in browser/webview
+Tech Stack
+Flutter
+Dart
+REST API
+Dio Package
+Screenshots
 
-This project is a starting point for a Flutter application.
+assets/screenshots folder
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Getting Started
+flutter pub get
+flutter run
